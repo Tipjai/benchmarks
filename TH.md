@@ -50,3 +50,13 @@
 ดาวน์โหลดทั้งโฟลเดอร์แล้วใช้ Python 3.9 ขึ้นไปรัน `python check.py` ได้เลย โปรแกรมจะอ่าน [ข้อมูลทั้งสี่ชุด](README.md#published-data) ในเครื่องแล้วแสดง [ผลคำนวณ](results.txt) ตัวอย่างเสียงในไฟล์ CSV มีเฉพาะข้อความที่ใช้ทดสอบ จึงใช้คำนวณอันดับเสียงอ่านใหม่ไม่ได้
 
 [ลองเปลี่ยนเวลาที่คุณยอมรอได้ใน Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/remote.ipynb) / [Notebook](remote.ipynb)
+
+## ถ้ารอได้แค่ 150 มิลลิวินาที โหมดไหนเปิดทันบ่อยกว่า?
+
+Smoothest เปิดทัน 4 ครั้ง ส่วน Sharpest เปิดทัน 3 ครั้ง แต่พอให้เวลา 200 มิลลิวินาที Sharpest เปิดทันทั้ง 7 ครั้ง เราทดสอบบนคอมเครื่องเดียวกัน เวลาที่ต้องรอผ่านอินเทอร์เน็ตจะต่างออกไป
+
+![เมื่อให้เวลา 200 มิลลิวินาที Sharpest เปิดทัน 7 ครั้ง Smoothest 4 ครั้ง และ TailRemote 0 ครั้ง จาก 7 ครั้งต่อแบบ](remote-deadlines.png)
+
+[ลองเลื่อนเวลาเอง](https://tipjai.github.io/soundcheck/remote-th/)
+
+[ดาวน์โหลดสมุดงาน](remote-starts.ipynb) แล้วเปิดใน Jupyter ที่มี Python 3 และ Matplotlib ข้อมูลครบทั้ง 21 รอบอยู่ในไฟล์ เปิดใช้ได้โดยไม่ต้องต่อเน็ต

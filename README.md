@@ -57,3 +57,13 @@ Of the 60 prompts in the [Thai voice benchmark](https://research.tipjai.com/en/r
 [Watch the short English explanation](https://tipjai.github.io/soundcheck/research-en/)
 
 [Count slow starts in Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/remote.ipynb) / [Notebook](remote.ipynb)
+
+## Which setting opens on time more often?
+
+At 150 ms, Smoothest made it four times and Sharpest three. At 200 ms, Sharpest made it all seven times. We ran both ends on one PC. Change the deadline to see where the order flips.
+
+![At 200 ms, Sharpest met the deadline in 7 of 7 runs, Smoothest in 4 and TailRemote in 0.](remote-deadlines.png)
+
+[Try the slider](https://tipjai.github.io/soundcheck/remote-en/)
+
+[Run offline](remote-starts.ipynb) with Jupyter, Python 3 and Matplotlib. The notebook contains all 21 measurements and the chart.
