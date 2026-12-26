@@ -70,6 +70,8 @@ At 150 ms, Smoothest made it four times and Sharpest three. At 200 ms, Sharpest 
 
 [Read the remote desktop results without signing in](https://nbviewer.org/github/Tipjai/benchmarks/blob/main/remote-starts.ipynb)
 
+[Explore all 21 startup times and the calculation on Kaggle](https://www.kaggle.com/code/anuthindanoi/tipjai-remote-vs-tailremote-21-startup-tests)
+
 ## Which ZIP reaches the other person first?
 
 [Notebook](zip-upload.ipynb) / [Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/zip-upload.ipynb)

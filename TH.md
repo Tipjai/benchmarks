@@ -63,6 +63,8 @@ Smoothest เปิดทัน 4 ครั้ง ส่วน Sharpest เป�
 
 [เปิดดูกราฟเวลารีโมตได้โดยไม่ต้องเข้าสู่ระบบ](https://nbviewer.org/github/Tipjai/benchmarks/blob/main/remote-starts.ipynb)
 
+[ดูเวลาครบทั้ง 21 รอบและวิธีคำนวณบน Kaggle](https://www.kaggle.com/code/anuthindanoi/tipjai-remote-vs-tailremote-21-startup-tests)
+
 ## บีบไฟล์เสร็จก่อน แล้วจะส่งถึงก่อนด้วยไหม?
 
 [Notebook](zip-upload.ipynb) / [Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/zip-upload.ipynb)
