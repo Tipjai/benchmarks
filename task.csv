@@ -1,0 +1,241 @@
+second,app,cpu_ms_per_s,private_mb,working_set_mb
+1,Tipjai Task in front,26.068,12.13,27.18
+1,Task Manager beside in front,133.005,228.20,135.14
+2,Tipjai Task in front,29.326,12.13,27.18
+2,Task Manager beside in front,120.893,228.20,135.14
+3,Tipjai Task in front,22.539,12.13,27.20
+3,Task Manager beside in front,133.039,228.20,135.21
+4,Tipjai Task in front,34.802,12.13,27.23
+4,Task Manager beside in front,194.931,228.20,135.21
+5,Tipjai Task in front,23.684,12.13,27.25
+5,Task Manager beside in front,176.300,228.23,135.25
+6,Tipjai Task in front,23.969,12.13,27.27
+6,Task Manager beside in front,174.423,228.23,135.29
+7,Tipjai Task in front,21.209,12.13,27.28
+7,Task Manager beside in front,180.044,228.23,135.46
+8,Tipjai Task in front,24.932,12.13,27.29
+8,Task Manager beside in front,171.197,228.23,135.54
+9,Tipjai Task in front,21.684,12.13,27.31
+9,Task Manager beside in front,162.630,228.26,135.80
+10,Tipjai Task in front,28.248,12.13,27.31
+10,Task Manager beside in front,150.510,228.26,135.86
+11,Tipjai Task in front,29.112,12.13,27.31
+11,Task Manager beside in front,137.264,228.29,135.86
+12,Tipjai Task in front,19.902,12.13,27.31
+12,Task Manager beside in front,125.981,228.29,135.86
+13,Tipjai Task in front,27.592,12.13,27.31
+13,Task Manager beside in front,168.603,228.29,135.89
+14,Tipjai Task in front,36.079,12.13,27.31
+14,Task Manager beside in front,176.325,228.29,135.91
+15,Tipjai Task in front,23.801,12.13,27.32
+15,Task Manager beside in front,147.857,228.29,135.91
+16,Tipjai Task in front,39.460,12.13,27.32
+16,Task Manager beside in front,119.021,229.29,136.91
+17,Tipjai Task in front,31.765,12.13,27.32
+17,Task Manager beside in front,139.115,228.29,135.91
+18,Tipjai Task in front,28.522,12.13,27.32
+18,Task Manager beside in front,148.076,228.29,135.91
+19,Tipjai Task in front,26.522,12.13,27.32
+19,Task Manager beside in front,142.241,228.29,135.92
+20,Tipjai Task in front,22.245,12.13,27.32
+20,Task Manager beside in front,142.417,228.30,135.92
+21,Tipjai Task in front,22.126,12.13,27.32
+21,Task Manager beside in front,133.671,228.30,135.94
+22,Tipjai Task in front,22.201,12.13,27.32
+22,Task Manager beside in front,132.133,228.30,135.94
+23,Tipjai Task in front,25.076,12.13,27.32
+23,Task Manager beside in front,142.926,228.30,135.94
+24,Tipjai Task in front,20.635,12.13,27.32
+24,Task Manager beside in front,157.224,228.30,135.95
+25,Tipjai Task in front,20.077,12.63,27.61
+25,Task Manager beside in front,174.426,228.30,135.95
+26,Tipjai Task in front,13.586,12.63,27.61
+26,Task Manager beside in front,212.956,228.30,135.95
+27,Tipjai Task in front,13.484,12.63,27.36
+27,Task Manager beside in front,163.605,228.30,135.97
+28,Tipjai Task in front,15.699,12.63,27.37
+28,Task Manager beside in front,193.800,228.30,136.02
+29,Tipjai Task in front,14.946,12.63,27.43
+29,Task Manager beside in front,181.580,228.30,136.04
+30,Tipjai Task in front,15.693,12.63,27.44
+30,Task Manager beside in front,176.796,228.30,136.04
+31,Tipjai Task in front,16.943,12.63,27.44
+31,Task Manager beside in front,158.537,228.30,136.04
+32,Tipjai Task in front,14.916,12.63,27.44
+32,Task Manager beside in front,141.595,228.42,136.16
+33,Tipjai Task in front,22.286,12.63,27.46
+33,Task Manager beside in front,140.087,228.42,136.16
+34,Tipjai Task in front,19.474,12.63,27.50
+34,Task Manager beside in front,151.803,228.42,136.16
+35,Tipjai Task in front,15.183,12.63,27.50
+35,Task Manager beside in front,141.450,228.42,136.16
+36,Tipjai Task in front,15.984,12.63,27.50
+36,Task Manager beside in front,154.349,228.42,136.16
+37,Tipjai Task in front,15.458,12.63,27.50
+37,Task Manager beside in front,159.549,228.42,136.17
+38,Tipjai Task in front,14.048,12.63,27.50
+38,Task Manager beside in front,170.255,228.42,136.17
+39,Tipjai Task in front,15.236,12.14,27.30
+39,Task Manager beside in front,176.943,228.42,136.17
+40,Tipjai Task in front,16.521,12.63,27.46
+40,Task Manager beside in front,200.504,228.42,136.20
+41,Tipjai Task in front,14.892,12.63,27.49
+41,Task Manager beside in front,156.498,228.42,136.20
+42,Tipjai Task in front,14.528,12.63,27.49
+42,Task Manager beside in front,135.717,228.54,136.31
+43,Tipjai Task in front,14.993,12.63,27.49
+43,Task Manager beside in front,184.461,228.54,136.31
+44,Tipjai Task in front,14.333,12.63,27.56
+44,Task Manager beside in front,161.142,228.54,136.31
+45,Tipjai Task in front,15.794,12.63,27.56
+45,Task Manager beside in front,157.933,228.54,136.32
+46,Tipjai Task in front,0.119,12.63,27.57
+46,Task Manager beside in front,179.600,228.54,136.32
+47,Tipjai Task in front,15.759,12.63,27.58
+47,Task Manager beside in front,157.634,228.54,136.36
+48,Tipjai Task in front,18.677,12.04,27.32
+48,Task Manager beside in front,178.037,228.54,136.46
+49,Tipjai Task in front,18.116,12.63,27.45
+49,Task Manager beside in front,163.635,228.54,136.46
+50,Tipjai Task in front,17.446,12.63,27.47
+50,Task Manager beside in front,160.448,228.54,136.46
+51,Tipjai Task in front,14.417,12.63,27.50
+51,Task Manager beside in front,152.874,228.54,136.46
+52,Tipjai Task in front,15.491,12.63,27.51
+52,Task Manager beside in front,146.784,228.54,136.46
+53,Tipjai Task in front,13.242,12.63,27.66
+53,Task Manager beside in front,138.045,228.54,136.46
+54,Tipjai Task in front,12.722,12.63,27.68
+54,Task Manager beside in front,123.311,228.54,136.46
+55,Tipjai Task in front,16.234,12.54,27.66
+55,Task Manager beside in front,108.986,228.50,136.45
+56,Tipjai Task in front,18.187,12.39,27.46
+56,Task Manager beside in front,174.740,228.50,136.46
+57,Tipjai Task in front,15.278,12.54,27.61
+57,Task Manager beside in front,151.296,228.50,136.46
+58,Tipjai Task in front,15.249,12.54,27.63
+58,Task Manager beside in front,159.150,228.50,136.46
+59,Tipjai Task in front,14.069,12.54,27.63
+59,Task Manager beside in front,154.763,228.50,136.46
+60,Tipjai Task in front,16.568,12.54,27.65
+60,Task Manager beside in front,178.803,228.50,136.46
+1,Tipjai Task behind,16.103,12.54,27.46
+1,Task Manager beside behind,177.448,228.50,136.48
+2,Tipjai Task behind,12.971,12.54,27.47
+2,Task Manager beside behind,145.749,228.50,136.48
+3,Tipjai Task behind,15.350,12.54,27.53
+3,Task Manager beside behind,148.790,228.50,136.48
+4,Tipjai Task behind,13.149,12.54,27.65
+4,Task Manager beside behind,148.722,228.50,136.48
+5,Tipjai Task behind,18.931,12.54,27.66
+5,Task Manager beside behind,156.202,228.59,138.89
+6,Tipjai Task behind,16.478,12.54,27.66
+6,Task Manager beside behind,156.463,228.62,140.15
+7,Tipjai Task behind,15.010,12.54,27.66
+7,Task Manager beside behind,149.259,228.62,140.15
+8,Tipjai Task behind,12.377,12.54,27.68
+8,Task Manager beside behind,133.701,228.62,140.16
+9,Tipjai Task behind,15.569,12.54,27.68
+9,Task Manager beside behind,150.618,228.62,140.17
+10,Tipjai Task behind,15.108,12.54,27.68
+10,Task Manager beside behind,145.620,228.74,140.29
+11,Tipjai Task behind,17.381,12.54,27.68
+11,Task Manager beside behind,142.257,228.74,140.29
+12,Tipjai Task behind,15.991,12.54,27.68
+12,Task Manager beside behind,122.146,228.74,140.32
+13,Tipjai Task behind,14.855,12.54,27.68
+13,Task Manager beside behind,143.269,228.74,140.32
+14,Tipjai Task behind,13.680,12.54,27.68
+14,Task Manager beside behind,151.018,228.80,140.36
+15,Tipjai Task behind,15.786,12.54,27.68
+15,Task Manager beside behind,145.111,228.80,140.36
+16,Tipjai Task behind,13.929,12.54,27.68
+16,Task Manager beside behind,137.994,228.80,140.52
+17,Tipjai Task behind,16.014,12.54,27.68
+17,Task Manager beside behind,134.725,228.80,140.52
+18,Tipjai Task behind,13.906,12.54,27.68
+18,Task Manager beside behind,116.838,228.80,140.52
+19,Tipjai Task behind,16.371,12.54,27.68
+19,Task Manager beside behind,194.999,228.80,140.54
+20,Tipjai Task behind,16.225,12.54,27.69
+20,Task Manager beside behind,176.525,228.80,140.54
+21,Tipjai Task behind,18.476,12.54,27.75
+21,Task Manager beside behind,155.187,228.80,140.54
+22,Tipjai Task behind,13.007,12.54,27.75
+22,Task Manager beside behind,180.913,228.80,140.54
+23,Tipjai Task behind,16.092,12.53,27.51
+23,Task Manager beside behind,188.782,228.80,140.55
+24,Tipjai Task behind,14.116,12.53,27.52
+24,Task Manager beside behind,179.190,228.80,140.56
+25,Tipjai Task behind,15.602,12.53,27.52
+25,Task Manager beside behind,164.938,228.80,140.57
+26,Tipjai Task behind,16.559,12.53,27.56
+26,Task Manager beside behind,166.833,228.80,140.57
+27,Tipjai Task behind,15.099,12.53,27.56
+27,Task Manager beside behind,155.761,228.80,140.60
+28,Tipjai Task behind,21.408,12.53,27.56
+28,Task Manager beside behind,154.927,228.80,140.60
+29,Tipjai Task behind,14.062,12.53,27.56
+29,Task Manager beside behind,160.979,228.80,140.60
+30,Tipjai Task behind,17.352,12.53,27.56
+30,Task Manager beside behind,150.932,228.80,140.60
+31,Tipjai Task behind,0.208,12.53,27.56
+31,Task Manager beside behind,174.891,228.80,140.60
+32,Tipjai Task behind,18.046,12.53,27.56
+32,Task Manager beside behind,157.668,228.80,140.61
+33,Tipjai Task behind,23.838,12.53,27.57
+33,Task Manager beside behind,169.788,228.80,140.61
+34,Tipjai Task behind,16.820,12.53,27.57
+34,Task Manager beside behind,156.590,228.80,140.61
+35,Tipjai Task behind,13.229,12.53,27.57
+35,Task Manager beside behind,150.665,228.73,140.62
+36,Tipjai Task behind,13.668,12.53,27.57
+36,Task Manager beside behind,146.100,228.73,140.62
+37,Tipjai Task behind,14.974,12.53,27.57
+37,Task Manager beside behind,145.265,228.73,140.62
+38,Tipjai Task behind,20.804,12.50,27.35
+38,Task Manager beside behind,141.382,228.73,140.63
+39,Tipjai Task behind,16.433,12.53,27.54
+39,Task Manager beside behind,146.018,228.73,140.63
+40,Tipjai Task behind,13.288,12.53,27.55
+40,Task Manager beside behind,115.950,228.73,140.63
+41,Tipjai Task behind,18.569,12.53,27.56
+41,Task Manager beside behind,131.770,228.73,140.63
+42,Tipjai Task behind,14.839,11.99,27.32
+42,Task Manager beside behind,117.206,228.73,140.63
+43,Tipjai Task behind,16.726,12.53,27.46
+43,Task Manager beside behind,144.366,228.73,140.63
+44,Tipjai Task behind,12.978,12.53,27.46
+44,Task Manager beside behind,135.161,228.73,140.63
+45,Tipjai Task behind,14.096,12.53,27.52
+45,Task Manager beside behind,142.204,228.73,140.63
+46,Tipjai Task behind,16.974,12.53,27.53
+46,Task Manager beside behind,136.871,228.73,140.63
+47,Tipjai Task behind,14.197,12.53,27.62
+47,Task Manager beside behind,134.062,228.73,140.63
+48,Tipjai Task behind,18.958,12.53,27.62
+48,Task Manager beside behind,180.299,228.73,140.63
+49,Tipjai Task behind,15.248,12.53,27.66
+49,Task Manager beside behind,163.917,228.73,140.63
+50,Tipjai Task behind,18.212,12.02,27.36
+50,Task Manager beside behind,152.562,228.73,140.63
+51,Tipjai Task behind,14.532,12.53,27.51
+51,Task Manager beside behind,143.509,228.73,140.64
+52,Tipjai Task behind,16.143,13.04,27.87
+52,Task Manager beside behind,152.946,228.73,140.64
+53,Tipjai Task behind,19.057,13.05,27.92
+53,Task Manager beside behind,188.152,228.73,140.64
+54,Tipjai Task behind,21.030,12.48,27.57
+54,Task Manager beside behind,153.141,228.73,140.65
+55,Tipjai Task behind,17.426,12.74,27.66
+55,Task Manager beside behind,142.708,228.73,140.65
+56,Tipjai Task behind,15.424,12.80,27.66
+56,Task Manager beside behind,152.131,228.73,140.65
+57,Tipjai Task behind,14.746,12.80,27.66
+57,Task Manager beside behind,154.094,228.73,140.66
+58,Tipjai Task behind,16.206,12.25,27.40
+58,Task Manager beside behind,144.653,228.73,140.66
+59,Tipjai Task behind,15.153,12.68,27.55
+59,Task Manager beside behind,144.981,228.73,140.79
+60,Tipjai Task behind,17.288,12.68,27.56
+60,Task Manager beside behind,114.290,229.73,141.79

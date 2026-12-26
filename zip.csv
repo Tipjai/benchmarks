@@ -1,0 +1,468 @@
+system,data,job,program,version,format,level,round,ms,cpu_ms,peak_mb,bytes,ok
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,1,0,683,1297,101.5,45879224,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,5,0,1241,2250,109.9,42943063,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,9,0,9211,17750,120.5,41492003,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,1,0,3855,7047,253.0,29666865,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,5,0,17946,34469,286.8,24643343,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,9,0,32775,63656,1647.4,23568135,yes
+windows-x64,go,make,7-Zip,26.06,zip,1,0,1868,3484,151.4,44324113,yes
+windows-x64,go,make,7-Zip,26.06,zip,5,0,7299,13953,151.7,42246443,yes
+windows-x64,go,make,7-Zip,26.06,zip,9,0,50305,99547,154.2,41390025,yes
+windows-x64,go,make,7-Zip,26.06,7z,1,0,3520,6078,22.7,29849678,yes
+windows-x64,go,make,7-Zip,26.06,7z,5,0,27653,40422,389.3,24521776,yes
+windows-x64,go,make,7-Zip,26.06,7z,9,0,37272,54562,1641.4,23496316,yes
+windows-x64,go,make,WinRAR,730,zip,1,0,4438,4922,24.8,44851847,yes
+windows-x64,go,make,WinRAR,730,zip,3,0,10748,12203,25.0,42669010,yes
+windows-x64,go,make,WinRAR,730,zip,5,0,24125,26656,24.8,42587553,yes
+windows-x64,go,make,WinRAR,730,rar,1,0,8147,9031,101.1,43076850,yes
+windows-x64,go,make,WinRAR,730,rar,3,0,6810,9859,101.1,39003847,yes
+windows-x64,go,make,WinRAR,730,rar,5,0,9272,14016,176.4,38928831,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,fast,0,1143,1312,160.1,57808755,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,normal,0,2283,2422,160.1,42741594,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,maximum,0,4125,4125,160.5,42374634,yes
+windows-x64,go,make,RustyRAR,0.3.4,7z,fast,0,62221,62094,108.4,36126930,yes
+windows-x64,go,make,RustyRAR,0.3.4,7z,normal,0,64026,63891,107.5,36126930,yes
+windows-x64,go,make,RustyRAR,0.3.4,7z,maximum,0,65086,65047,107.1,36126930,yes
+windows-x64,go,make,Windows tar,3.8.9,zip,,0,5016,4844,4.3,43628723,different
+windows-x64,go,unpack,Tipjai RAR,1.0.0,zip,,0,1520,1938,47.3,42246443,yes
+windows-x64,go,unpack,7-Zip,26.06,zip,,0,3671,3297,8.9,42246443,yes
+windows-x64,go,unpack,WinRAR,730,zip,,0,3493,3078,8.3,42246443,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,zip,,0,15672,26672,24.6,42246443,yes
+windows-x64,go,unpack,Windows tar,3.8.9,zip,,0,2657,2109,4.7,42246443,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,7z,,0,2135,2641,213.5,24521776,yes
+windows-x64,go,unpack,7-Zip,26.06,7z,,0,3832,3219,59.3,24521776,yes
+windows-x64,go,unpack,WinRAR,730,7z,,0,13546,4094,62.7,24521776,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,7z,,0,6193,5750,36.9,24521776,yes
+windows-x64,go,unpack,Windows tar,3.8.9,7z,,0,7,16,1.1,24521776,failed
+windows-x64,go,unpack,Tipjai RAR,1.0.0,rar,,0,1831,2828,40.8,39003847,yes
+windows-x64,go,unpack,7-Zip,26.06,rar,,0,3602,2969,11.9,39003847,yes
+windows-x64,go,unpack,WinRAR,730,rar,,0,3634,3250,18.5,39003847,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,rar,,0,8462,7938,17.7,39003847,yes
+windows-x64,go,unpack,Windows tar,3.8.9,rar,,0,3946,3375,9.8,39003847,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,1,0,732,1328,19.7,73643773,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,5,0,1473,2812,21.1,67667537,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,9,0,13760,27078,38.9,64772583,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,1,0,6365,12047,85.7,58439686,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,5,0,26993,51719,204.4,49775602,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,9,0,41480,79750,1668.4,48619579,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,1,0,2553,4609,138.0,70252453,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,5,0,12947,22797,138.2,65636396,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,9,0,87992,158469,140.7,64727209,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,1,0,4794,9500,11.4,59126570,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,5,0,47355,68484,377.7,49574305,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,9,0,64715,93484,2189.4,48688237,yes
+windows-x64,silesia,make,WinRAR,730,zip,1,0,2084,3109,16.2,71249246,yes
+windows-x64,silesia,make,WinRAR,730,zip,3,0,3601,5984,16.2,67592838,yes
+windows-x64,silesia,make,WinRAR,730,zip,5,0,4435,7406,16.3,67368372,yes
+windows-x64,silesia,make,WinRAR,730,rar,1,0,3106,4516,289.8,66682466,yes
+windows-x64,silesia,make,WinRAR,730,rar,3,0,16654,30703,289.8,54205789,yes
+windows-x64,silesia,make,WinRAR,730,rar,5,0,26498,49031,565.2,53130962,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,fast,0,913,906,64.0,94127188,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,normal,0,2971,2984,64.0,68896402,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,maximum,0,6916,6906,64.1,67577075,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,7z,fast,0,108218,108156,94.6,49222900,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,7z,normal,0,111123,111047,94.6,49222900,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,7z,maximum,0,119427,119391,94.5,49222900,yes
+windows-x64,silesia,make,Windows tar,3.8.9,zip,,0,7597,7609,2.0,68004865,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,zip,,0,703,391,135.4,65636396,yes
+windows-x64,silesia,unpack,7-Zip,26.06,zip,,0,945,938,2.4,65636396,yes
+windows-x64,silesia,unpack,WinRAR,730,zip,,0,879,844,8.2,65636396,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,zip,,0,477,484,4.5,65636396,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,zip,,0,674,672,1.4,65636396,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,7z,,0,1689,1703,258.9,49574305,yes
+windows-x64,silesia,unpack,7-Zip,26.06,7z,,0,1686,1688,62.8,49574305,yes
+windows-x64,silesia,unpack,WinRAR,730,7z,,0,2090,1719,65.9,49574305,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,7z,,0,3556,3562,33.4,49574305,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,7z,,0,7,0,1.0,49574305,failed
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,rar,,0,472,891,77.0,54205789,yes
+windows-x64,silesia,unpack,7-Zip,26.06,rar,,0,559,547,35.0,54205789,yes
+windows-x64,silesia,unpack,WinRAR,730,rar,,0,812,1234,42.6,54205789,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,rar,,0,1407,1109,135.9,54205789,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,rar,,0,1326,1328,65.4,54205789,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,1,0,363,703,12.5,39214104,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,5,0,827,1641,13.8,36682334,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,9,0,5033,10047,35.5,35153528,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,1,0,3152,6109,33.1,32914005,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,5,0,15898,31125,190.6,26571634,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,9,0,23023,45297,839.3,25069408,yes
+windows-x64,text,make,7-Zip,26.06,zip,1,0,2332,2328,135.8,37907872,yes
+windows-x64,text,make,7-Zip,26.06,zip,5,0,9619,9625,135.9,35194968,yes
+windows-x64,text,make,7-Zip,26.06,zip,9,0,48101,48078,137.1,35103514,yes
+windows-x64,text,make,7-Zip,26.06,7z,1,0,2968,5875,11.3,33406883,yes
+windows-x64,text,make,7-Zip,26.06,7z,5,0,66583,83375,377.7,25399294,yes
+windows-x64,text,make,7-Zip,26.06,7z,9,0,70978,90609,1044.9,24799513,yes
+windows-x64,text,make,WinRAR,730,zip,1,0,1140,1781,16.2,38160895,yes
+windows-x64,text,make,WinRAR,730,zip,3,0,2035,3469,16.2,36293521,yes
+windows-x64,text,make,WinRAR,730,zip,5,0,2329,3875,16.2,36211417,yes
+windows-x64,text,make,WinRAR,730,rar,1,0,1656,2438,289.8,35251921,yes
+windows-x64,text,make,WinRAR,730,rar,3,0,19955,38297,289.7,28649974,yes
+windows-x64,text,make,WinRAR,730,rar,5,0,24850,47703,565.1,27351373,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,fast,0,541,547,4.8,52706102,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,normal,0,1655,1656,4.8,36879129,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,maximum,0,3398,3391,4.8,36493434,yes
+windows-x64,text,make,RustyRAR,0.3.4,7z,fast,0,76772,76719,94.4,26368157,yes
+windows-x64,text,make,RustyRAR,0.3.4,7z,normal,0,73728,73703,94.5,26368157,yes
+windows-x64,text,make,RustyRAR,0.3.4,7z,maximum,0,79466,79438,94.4,26368157,yes
+windows-x64,text,make,Windows tar,3.8.9,zip,,0,4721,4703,2.0,36524952,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,zip,,0,188,188,10.8,35194968,yes
+windows-x64,text,unpack,7-Zip,26.06,zip,,0,535,531,2.3,35194968,yes
+windows-x64,text,unpack,WinRAR,730,zip,,0,516,531,8.3,35194968,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,zip,,0,270,281,4.4,35194968,yes
+windows-x64,text,unpack,Windows tar,3.8.9,zip,,0,364,359,1.3,35194968,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,7z,,0,946,953,128.2,25399294,yes
+windows-x64,text,unpack,7-Zip,26.06,7z,,0,934,938,121.5,25399294,yes
+windows-x64,text,unpack,WinRAR,730,7z,,0,1069,984,124.6,25399294,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,7z,,0,1930,1922,33.4,25399294,yes
+windows-x64,text,unpack,Windows tar,3.8.9,7z,,0,7,0,1.0,25399294,failed
+windows-x64,text,unpack,Tipjai RAR,1.0.0,rar,,0,382,516,44.8,28649974,yes
+windows-x64,text,unpack,7-Zip,26.06,rar,,0,311,312,34.6,28649974,yes
+windows-x64,text,unpack,WinRAR,730,rar,,0,446,562,42.3,28649974,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,rar,,0,1021,578,231.7,28649974,yes
+windows-x64,text,unpack,Windows tar,3.8.9,rar,,0,798,797,65.3,28649974,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,1,1,700,1328,103.3,45879224,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,5,1,1241,2281,104.2,42943063,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,9,1,9074,17812,119.2,41492003,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,1,1,3889,7172,249.3,29666865,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,5,1,18267,35047,288.3,24643343,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,9,1,33356,65094,1659.9,23568135,yes
+windows-x64,go,make,7-Zip,26.06,zip,1,1,1840,3328,151.4,44324113,yes
+windows-x64,go,make,7-Zip,26.06,zip,5,1,7276,14078,151.7,42246443,yes
+windows-x64,go,make,7-Zip,26.06,7z,1,1,3623,6266,22.7,29849678,yes
+windows-x64,go,make,7-Zip,26.06,7z,5,1,29469,42609,389.3,24521776,yes
+windows-x64,go,make,7-Zip,26.06,7z,9,1,38699,56672,1641.4,23496316,yes
+windows-x64,go,make,WinRAR,730,zip,1,1,4208,4797,24.7,44851847,yes
+windows-x64,go,make,WinRAR,730,zip,3,1,10478,11938,24.8,42669010,yes
+windows-x64,go,make,WinRAR,730,zip,5,1,23945,26656,24.7,42587553,yes
+windows-x64,go,make,WinRAR,730,rar,1,1,8155,9219,101.2,43076850,yes
+windows-x64,go,make,WinRAR,730,rar,3,1,7026,10281,101.0,39003847,yes
+windows-x64,go,make,WinRAR,730,rar,5,1,9529,13969,176.2,38928831,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,fast,1,992,1203,160.6,57808755,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,normal,1,2285,2406,160.7,42741594,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,maximum,1,3959,4109,160.5,42374634,yes
+windows-x64,go,make,Windows tar,3.8.9,zip,,1,4793,4797,4.3,43628723,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,zip,,1,1543,2078,47.4,42246443,yes
+windows-x64,go,unpack,7-Zip,26.06,zip,,1,3517,3250,8.9,42246443,yes
+windows-x64,go,unpack,WinRAR,730,zip,,1,3249,2953,8.3,42246443,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,zip,,1,15387,26094,24.3,42246443,yes
+windows-x64,go,unpack,Windows tar,3.8.9,zip,,1,2426,2125,4.7,42246443,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,7z,,1,2125,2656,213.6,24521776,yes
+windows-x64,go,unpack,7-Zip,26.06,7z,,1,3863,3203,59.3,24521776,yes
+windows-x64,go,unpack,WinRAR,730,7z,,1,10689,3953,62.4,24521776,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,7z,,1,5996,5734,36.9,24521776,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,rar,,1,1814,2672,40.7,39003847,yes
+windows-x64,go,unpack,7-Zip,26.06,rar,,1,3520,2922,11.9,39003847,yes
+windows-x64,go,unpack,WinRAR,730,rar,,1,3499,3250,18.5,39003847,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,rar,,1,8411,7969,17.6,39003847,yes
+windows-x64,go,unpack,Windows tar,3.8.9,rar,,1,6880,3422,9.9,39003847,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,1,1,644,1266,19.7,73643773,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,5,1,1449,2828,21.1,67667537,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,9,1,13735,27031,38.9,64772583,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,1,1,5681,10766,85.7,58439686,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,5,1,25860,49453,204.3,49775602,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,1,1,2652,4594,138.0,70252453,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,5,1,12968,22891,138.2,65636396,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,1,1,4848,9656,12.3,59126570,yes
+windows-x64,silesia,make,WinRAR,730,zip,1,1,2079,3016,16.3,71249246,yes
+windows-x64,silesia,make,WinRAR,730,zip,3,1,3609,5859,16.2,67592838,yes
+windows-x64,silesia,make,WinRAR,730,zip,5,1,4490,7609,16.2,67368372,yes
+windows-x64,silesia,make,WinRAR,730,rar,1,1,3329,5062,289.8,66682466,yes
+windows-x64,silesia,make,WinRAR,730,rar,3,1,17743,32969,289.7,54205789,yes
+windows-x64,silesia,make,WinRAR,730,rar,5,1,29374,54641,565.4,53130962,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,fast,1,912,922,64.1,94127188,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,normal,1,2994,3016,64.0,68896402,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,maximum,1,6936,6938,64.0,67577075,yes
+windows-x64,silesia,make,Windows tar,3.8.9,zip,,1,7661,7656,2.0,68004865,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,zip,,1,708,375,135.4,65636396,yes
+windows-x64,silesia,unpack,7-Zip,26.06,zip,,1,949,953,2.4,65636396,yes
+windows-x64,silesia,unpack,WinRAR,730,zip,,1,864,844,8.3,65636396,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,zip,,1,480,469,4.5,65636396,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,zip,,1,675,688,1.4,65636396,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,7z,,1,1725,1719,259.0,49574305,yes
+windows-x64,silesia,unpack,7-Zip,26.06,7z,,1,1697,1688,62.8,49574305,yes
+windows-x64,silesia,unpack,WinRAR,730,7z,,1,2281,1734,65.9,49574305,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,7z,,1,3620,3609,33.4,49574305,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,rar,,1,471,875,77.0,54205789,yes
+windows-x64,silesia,unpack,7-Zip,26.06,rar,,1,548,562,35.0,54205789,yes
+windows-x64,silesia,unpack,WinRAR,730,rar,,1,809,1109,42.6,54205789,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,rar,,1,1402,1094,136.1,54205789,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,rar,,1,1357,1344,65.4,54205789,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,1,1,362,703,13.0,39214104,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,5,1,820,1625,13.7,36682334,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,9,1,5096,10062,32.9,35153528,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,1,1,3551,6984,33.2,32914005,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,5,1,16147,31750,190.6,26571634,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,9,1,23452,46312,839.3,25069408,yes
+windows-x64,text,make,7-Zip,26.06,zip,1,1,2340,2344,135.8,37907872,yes
+windows-x64,text,make,7-Zip,26.06,zip,5,1,9689,9672,135.9,35194968,yes
+windows-x64,text,make,7-Zip,26.06,7z,1,1,2934,5812,11.3,33406883,yes
+windows-x64,text,make,WinRAR,730,zip,1,1,1160,1750,16.2,38160895,yes
+windows-x64,text,make,WinRAR,730,zip,3,1,2067,3250,16.3,36293521,yes
+windows-x64,text,make,WinRAR,730,zip,5,1,2318,3891,16.2,36211417,yes
+windows-x64,text,make,WinRAR,730,rar,1,1,1652,2453,289.9,35251921,yes
+windows-x64,text,make,WinRAR,730,rar,3,1,20339,38859,289.9,28649974,yes
+windows-x64,text,make,WinRAR,730,rar,5,1,25487,48359,565.3,27351373,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,fast,1,545,547,4.8,52706102,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,normal,1,1651,1672,4.9,36879129,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,maximum,1,3403,3406,4.8,36493434,yes
+windows-x64,text,make,Windows tar,3.8.9,zip,,1,4744,4719,2.0,36524952,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,zip,,1,188,203,10.8,35194968,yes
+windows-x64,text,unpack,7-Zip,26.06,zip,,1,563,562,2.3,35194968,yes
+windows-x64,text,unpack,WinRAR,730,zip,,1,509,500,8.3,35194968,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,zip,,1,270,266,4.4,35194968,yes
+windows-x64,text,unpack,Windows tar,3.8.9,zip,,1,365,375,1.4,35194968,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,7z,,1,964,969,128.3,25399294,yes
+windows-x64,text,unpack,7-Zip,26.06,7z,,1,978,969,121.5,25399294,yes
+windows-x64,text,unpack,WinRAR,730,7z,,1,1072,969,124.7,25399294,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,7z,,1,1856,1859,33.4,25399294,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,rar,,1,363,469,44.8,28649974,yes
+windows-x64,text,unpack,7-Zip,26.06,rar,,1,302,297,34.5,28649974,yes
+windows-x64,text,unpack,WinRAR,730,rar,,1,440,578,42.3,28649974,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,rar,,1,1033,594,231.8,28649974,yes
+windows-x64,text,unpack,Windows tar,3.8.9,rar,,1,833,828,65.3,28649974,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,1,2,711,1344,101.0,45879224,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,5,2,1234,2219,110.6,42943063,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,9,2,9066,17844,121.8,41492003,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,1,2,4207,7625,260.6,29666865,yes
+windows-x64,go,make,7-Zip,26.06,zip,1,2,1887,3406,151.3,44324113,yes
+windows-x64,go,make,7-Zip,26.06,zip,5,2,7241,13922,151.5,42246443,yes
+windows-x64,go,make,7-Zip,26.06,7z,1,2,3559,6125,22.7,29849678,yes
+windows-x64,go,make,WinRAR,730,zip,1,2,4196,4531,24.8,44851847,yes
+windows-x64,go,make,WinRAR,730,zip,3,2,10464,12016,24.7,42669010,yes
+windows-x64,go,make,WinRAR,730,rar,1,2,8099,9047,101.3,43076850,yes
+windows-x64,go,make,WinRAR,730,rar,3,2,6942,9922,100.9,39003847,yes
+windows-x64,go,make,WinRAR,730,rar,5,2,9373,13766,176.2,38928831,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,fast,2,1076,1234,161.2,57808755,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,normal,2,2255,2359,161.1,42741594,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,maximum,2,3949,4125,161.2,42374634,yes
+windows-x64,go,make,Windows tar,3.8.9,zip,,2,4795,4750,4.3,43628723,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,zip,,2,1451,1906,45.7,42246443,yes
+windows-x64,go,unpack,7-Zip,26.06,zip,,2,3548,3188,8.9,42246443,yes
+windows-x64,go,unpack,WinRAR,730,zip,,2,3415,3000,8.4,42246443,yes
+windows-x64,go,unpack,Windows tar,3.8.9,zip,,2,2306,2062,4.7,42246443,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,7z,,2,2238,2547,213.5,24521776,yes
+windows-x64,go,unpack,7-Zip,26.06,7z,,2,3610,3172,59.3,24521776,yes
+windows-x64,go,unpack,WinRAR,730,7z,,2,13253,4031,62.5,24521776,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,7z,,2,6271,5766,36.8,24521776,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,rar,,2,1898,2688,40.7,39003847,yes
+windows-x64,go,unpack,7-Zip,26.06,rar,,2,3389,2953,11.9,39003847,yes
+windows-x64,go,unpack,WinRAR,730,rar,,2,3409,3281,18.5,39003847,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,rar,,2,8415,7859,17.7,39003847,yes
+windows-x64,go,unpack,Windows tar,3.8.9,rar,,2,3707,3375,9.8,39003847,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,1,2,641,1266,19.8,73643773,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,5,2,1498,2844,22.8,67667537,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,1,2,5934,11141,85.7,58439686,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,1,2,2603,4609,138.0,70252453,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,5,2,13063,23016,138.2,65636396,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,1,2,4906,9734,12.3,59126570,yes
+windows-x64,silesia,make,WinRAR,730,zip,1,2,2059,3188,16.2,71249246,yes
+windows-x64,silesia,make,WinRAR,730,zip,3,2,3586,5906,16.2,67592838,yes
+windows-x64,silesia,make,WinRAR,730,zip,5,2,4445,7547,16.2,67368372,yes
+windows-x64,silesia,make,WinRAR,730,rar,1,2,3133,4438,289.8,66682466,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,fast,2,916,922,64.0,94127188,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,normal,2,2975,2984,64.1,68896402,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,maximum,2,6936,6938,64.0,67577075,yes
+windows-x64,silesia,make,Windows tar,3.8.9,zip,,2,7625,7609,2.0,68004865,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,zip,,2,706,344,135.3,65636396,yes
+windows-x64,silesia,unpack,7-Zip,26.06,zip,,2,942,938,2.4,65636396,yes
+windows-x64,silesia,unpack,WinRAR,730,zip,,2,861,875,8.3,65636396,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,zip,,2,478,469,4.5,65636396,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,zip,,2,669,672,1.4,65636396,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,7z,,2,1703,1703,259.0,49574305,yes
+windows-x64,silesia,unpack,7-Zip,26.06,7z,,2,1663,1688,62.8,49574305,yes
+windows-x64,silesia,unpack,WinRAR,730,7z,,2,2370,1656,65.9,49574305,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,7z,,2,3524,3531,33.4,49574305,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,rar,,2,459,875,77.0,54205789,yes
+windows-x64,silesia,unpack,7-Zip,26.06,rar,,2,532,531,35.0,54205789,yes
+windows-x64,silesia,unpack,WinRAR,730,rar,,2,798,1062,42.5,54205789,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,rar,,2,1378,1156,136.0,54205789,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,rar,,2,1300,1297,65.4,54205789,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,1,2,362,703,12.5,39214104,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,5,2,830,1688,14.2,36682334,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,9,2,5175,9984,32.9,35153528,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,1,2,3173,6188,33.1,32914005,yes
+windows-x64,text,make,7-Zip,26.06,zip,1,2,2336,2328,135.8,37907872,yes
+windows-x64,text,make,7-Zip,26.06,zip,5,2,9590,9609,135.9,35194968,yes
+windows-x64,text,make,7-Zip,26.06,7z,1,2,2892,5734,11.3,33406883,yes
+windows-x64,text,make,WinRAR,730,zip,1,2,1143,1641,16.5,38160895,yes
+windows-x64,text,make,WinRAR,730,zip,3,2,2023,3375,16.3,36293521,yes
+windows-x64,text,make,WinRAR,730,zip,5,2,2301,3906,16.3,36211417,yes
+windows-x64,text,make,WinRAR,730,rar,1,2,1588,2359,289.7,35251921,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,fast,2,542,562,4.8,52706102,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,normal,2,1642,1656,4.8,36879129,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,maximum,2,3406,3391,4.9,36493434,yes
+windows-x64,text,make,Windows tar,3.8.9,zip,,2,4715,4719,2.0,36524952,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,zip,,2,187,188,10.8,35194968,yes
+windows-x64,text,unpack,7-Zip,26.06,zip,,2,532,547,2.4,35194968,yes
+windows-x64,text,unpack,WinRAR,730,zip,,2,507,500,8.3,35194968,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,zip,,2,267,266,4.4,35194968,yes
+windows-x64,text,unpack,Windows tar,3.8.9,zip,,2,363,375,1.4,35194968,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,7z,,2,919,938,128.2,25399294,yes
+windows-x64,text,unpack,7-Zip,26.06,7z,,2,925,922,121.4,25399294,yes
+windows-x64,text,unpack,WinRAR,730,7z,,2,1096,906,124.6,25399294,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,7z,,2,1852,1844,33.4,25399294,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,rar,,2,368,484,44.8,28649974,yes
+windows-x64,text,unpack,7-Zip,26.06,rar,,2,309,297,34.6,28649974,yes
+windows-x64,text,unpack,WinRAR,730,rar,,2,444,594,42.3,28649974,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,rar,,2,1021,625,231.8,28649974,yes
+windows-x64,text,unpack,Windows tar,3.8.9,rar,,2,814,812,65.3,28649974,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,1,3,694,1297,98.4,45879224,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,5,3,1241,2281,104.6,42943063,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,9,3,9188,17844,121.3,41492003,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,1,3,4044,7375,253.4,29666865,yes
+windows-x64,go,make,7-Zip,26.06,zip,1,3,1821,3406,151.4,44324113,yes
+windows-x64,go,make,7-Zip,26.06,zip,5,3,7249,14109,151.6,42246443,yes
+windows-x64,go,make,7-Zip,26.06,7z,1,3,3551,6109,23.7,29849678,yes
+windows-x64,go,make,WinRAR,730,zip,1,3,4204,4828,24.7,44851847,yes
+windows-x64,go,make,WinRAR,730,rar,1,3,8126,9250,101.2,43076850,yes
+windows-x64,go,make,WinRAR,730,rar,3,3,7011,10188,101.0,39003847,yes
+windows-x64,go,make,WinRAR,730,rar,5,3,9276,14016,176.3,38928831,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,fast,3,1075,1172,160.8,57808755,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,normal,3,2256,2406,160.5,42741594,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,maximum,3,3968,4156,160.5,42374634,yes
+windows-x64,go,make,Windows tar,3.8.9,zip,,3,4846,4766,4.3,43628723,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,zip,,3,1447,1828,48.0,42246443,yes
+windows-x64,go,unpack,7-Zip,26.06,zip,,3,3638,3188,8.9,42246443,yes
+windows-x64,go,unpack,WinRAR,730,zip,,3,3296,3047,8.4,42246443,yes
+windows-x64,go,unpack,Windows tar,3.8.9,zip,,3,2278,2094,4.7,42246443,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,7z,,3,2337,2641,213.6,24521776,yes
+windows-x64,go,unpack,7-Zip,26.06,7z,,3,3651,3312,59.3,24521776,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,7z,,3,6354,5750,36.9,24521776,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,rar,,3,1863,2953,40.8,39003847,yes
+windows-x64,go,unpack,7-Zip,26.06,rar,,3,3351,2922,11.9,39003847,yes
+windows-x64,go,unpack,WinRAR,730,rar,,3,3619,3375,18.4,39003847,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,rar,,3,8332,7984,18.5,39003847,yes
+windows-x64,go,unpack,Windows tar,3.8.9,rar,,3,3615,3406,9.8,39003847,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,1,3,681,1281,19.7,73643773,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,5,3,1480,2828,21.1,67667537,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,1,3,7520,14297,85.8,58439686,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,1,3,2637,4656,138.0,70252453,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,1,3,5268,10484,12.3,59126570,yes
+windows-x64,silesia,make,WinRAR,730,zip,1,3,2110,3047,16.2,71249246,yes
+windows-x64,silesia,make,WinRAR,730,zip,3,3,3684,6281,16.2,67592838,yes
+windows-x64,silesia,make,WinRAR,730,zip,5,3,4517,7734,16.2,67368372,yes
+windows-x64,silesia,make,WinRAR,730,rar,1,3,3364,4766,289.7,66682466,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,fast,3,915,938,64.1,94127188,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,normal,3,2986,3000,64.1,68896402,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,maximum,3,6961,6953,64.0,67577075,yes
+windows-x64,silesia,make,Windows tar,3.8.9,zip,,3,7677,7672,2.0,68004865,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,zip,,3,710,391,135.4,65636396,yes
+windows-x64,silesia,unpack,7-Zip,26.06,zip,,3,950,953,2.4,65636396,yes
+windows-x64,silesia,unpack,WinRAR,730,zip,,3,875,891,8.4,65636396,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,zip,,3,482,484,4.5,65636396,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,zip,,3,679,672,1.4,65636396,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,7z,,3,1819,1812,258.9,49574305,yes
+windows-x64,silesia,unpack,7-Zip,26.06,7z,,3,1781,1766,62.8,49574305,yes
+windows-x64,silesia,unpack,WinRAR,730,7z,,3,2675,1812,66.0,49574305,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,7z,,3,3653,3625,33.4,49574305,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,rar,,3,492,953,76.9,54205789,yes
+windows-x64,silesia,unpack,7-Zip,26.06,rar,,3,619,609,35.0,54205789,yes
+windows-x64,silesia,unpack,WinRAR,730,rar,,3,844,1172,42.5,54205789,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,rar,,3,1438,1125,135.9,54205789,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,rar,,3,1465,1453,65.4,54205789,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,1,3,368,719,12.6,39214104,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,5,3,827,1656,12.7,36682334,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,9,3,5226,10078,32.9,35153528,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,1,3,4027,7938,33.1,32914005,yes
+windows-x64,text,make,7-Zip,26.06,zip,1,3,2355,2359,135.8,37907872,yes
+windows-x64,text,make,7-Zip,26.06,zip,5,3,9722,9719,135.9,35194968,yes
+windows-x64,text,make,7-Zip,26.06,7z,1,3,3159,6250,11.4,33406883,yes
+windows-x64,text,make,WinRAR,730,zip,1,3,1150,1734,16.2,38160895,yes
+windows-x64,text,make,WinRAR,730,zip,3,3,2047,3438,16.3,36293521,yes
+windows-x64,text,make,WinRAR,730,zip,5,3,2341,3953,16.3,36211417,yes
+windows-x64,text,make,WinRAR,730,rar,1,3,1709,2609,289.7,35251921,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,fast,3,549,547,4.8,52706102,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,normal,3,1670,1672,4.8,36879129,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,maximum,3,3402,3406,4.8,36493434,yes
+windows-x64,text,make,Windows tar,3.8.9,zip,,3,4719,4719,2.0,36524952,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,zip,,3,189,188,10.8,35194968,yes
+windows-x64,text,unpack,7-Zip,26.06,zip,,3,537,547,2.3,35194968,yes
+windows-x64,text,unpack,WinRAR,730,zip,,3,520,484,8.3,35194968,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,zip,,3,275,297,4.4,35194968,yes
+windows-x64,text,unpack,Windows tar,3.8.9,zip,,3,367,375,1.4,35194968,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,7z,,3,1019,1047,128.2,25399294,yes
+windows-x64,text,unpack,7-Zip,26.06,7z,,3,1014,1016,121.5,25399294,yes
+windows-x64,text,unpack,WinRAR,730,7z,,3,1123,1078,124.6,25399294,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,7z,,3,1983,1984,33.4,25399294,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,rar,,3,426,484,44.8,28649974,yes
+windows-x64,text,unpack,7-Zip,26.06,rar,,3,404,406,34.6,28649974,yes
+windows-x64,text,unpack,WinRAR,730,rar,,3,495,656,42.3,28649974,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,rar,,3,1065,609,231.7,28649974,yes
+windows-x64,text,unpack,Windows tar,3.8.9,rar,,3,886,875,65.3,28649974,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,1,4,743,1344,103.7,45879224,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,zip,5,4,1251,2266,108.4,42943063,yes
+windows-x64,go,make,Tipjai RAR,1.0.0,7z,1,4,4920,9125,256.1,29666865,yes
+windows-x64,go,make,7-Zip,26.06,zip,1,4,1890,3469,151.4,44324113,yes
+windows-x64,go,make,7-Zip,26.06,zip,5,4,7279,14078,151.6,42246443,yes
+windows-x64,go,make,7-Zip,26.06,7z,1,4,3789,6344,24.7,29849678,yes
+windows-x64,go,make,WinRAR,730,zip,1,4,4291,4781,24.8,44851847,yes
+windows-x64,go,make,WinRAR,730,rar,3,4,7042,10422,101.0,39003847,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,fast,4,1094,1250,160.7,57808755,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,normal,4,2265,2422,161.1,42741594,yes
+windows-x64,go,make,RustyRAR,0.3.4,zip,maximum,4,3977,4172,160.6,42374634,yes
+windows-x64,go,make,Windows tar,3.8.9,zip,,4,4939,4875,4.3,43628723,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,zip,,4,1482,1969,47.4,42246443,yes
+windows-x64,go,unpack,7-Zip,26.06,zip,,4,3571,3250,8.9,42246443,yes
+windows-x64,go,unpack,WinRAR,730,zip,,4,3430,2969,8.3,42246443,yes
+windows-x64,go,unpack,Windows tar,3.8.9,zip,,4,2344,2109,4.7,42246443,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,7z,,4,2324,2469,213.6,24521776,yes
+windows-x64,go,unpack,7-Zip,26.06,7z,,4,3755,3359,59.3,24521776,yes
+windows-x64,go,unpack,RustyRAR,0.3.4,7z,,4,6287,5812,36.8,24521776,yes
+windows-x64,go,unpack,Tipjai RAR,1.0.0,rar,,4,1779,2922,40.7,39003847,yes
+windows-x64,go,unpack,7-Zip,26.06,rar,,4,3397,2906,11.9,39003847,yes
+windows-x64,go,unpack,WinRAR,730,rar,,4,3578,3312,18.5,39003847,yes
+windows-x64,go,unpack,Windows tar,3.8.9,rar,,4,3786,3375,9.8,39003847,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,1,4,642,1266,22.0,73643773,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,zip,5,4,1496,2844,21.1,67667537,yes
+windows-x64,silesia,make,Tipjai RAR,1.0.0,7z,1,4,6552,12406,85.8,58439686,yes
+windows-x64,silesia,make,7-Zip,26.06,zip,1,4,2665,4656,138.0,70252453,yes
+windows-x64,silesia,make,7-Zip,26.06,7z,1,4,5378,10625,12.3,59126570,yes
+windows-x64,silesia,make,WinRAR,730,zip,1,4,2114,2984,16.3,71249246,yes
+windows-x64,silesia,make,WinRAR,730,zip,3,4,3651,6062,16.3,67592838,yes
+windows-x64,silesia,make,WinRAR,730,zip,5,4,4506,7531,16.2,67368372,yes
+windows-x64,silesia,make,WinRAR,730,rar,1,4,3380,4969,289.7,66682466,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,fast,4,917,938,64.1,94127188,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,normal,4,2984,3000,64.0,68896402,yes
+windows-x64,silesia,make,RustyRAR,0.3.4,zip,maximum,4,6942,6953,64.0,67577075,yes
+windows-x64,silesia,make,Windows tar,3.8.9,zip,,4,7623,7625,2.0,68004865,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,zip,,4,713,453,135.4,65636396,yes
+windows-x64,silesia,unpack,7-Zip,26.06,zip,,4,943,953,2.3,65636396,yes
+windows-x64,silesia,unpack,WinRAR,730,zip,,4,859,844,8.3,65636396,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,zip,,4,481,484,4.5,65636396,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,zip,,4,669,672,1.4,65636396,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,7z,,4,1677,1688,258.9,49574305,yes
+windows-x64,silesia,unpack,7-Zip,26.06,7z,,4,1700,1703,62.8,49574305,yes
+windows-x64,silesia,unpack,WinRAR,730,7z,,4,2118,1750,65.9,49574305,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,7z,,4,3651,3641,33.4,49574305,yes
+windows-x64,silesia,unpack,Tipjai RAR,1.0.0,rar,,4,511,1016,77.0,54205789,yes
+windows-x64,silesia,unpack,7-Zip,26.06,rar,,4,596,594,35.0,54205789,yes
+windows-x64,silesia,unpack,WinRAR,730,rar,,4,851,1203,42.6,54205789,yes
+windows-x64,silesia,unpack,RustyRAR,0.3.4,rar,,4,1439,1188,136.0,54205789,yes
+windows-x64,silesia,unpack,Windows tar,3.8.9,rar,,4,1417,1438,65.4,54205789,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,1,4,365,719,12.5,39214104,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,5,4,839,1641,12.6,36682334,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,zip,9,4,5095,10109,35.4,35153528,yes
+windows-x64,text,make,Tipjai RAR,1.0.0,7z,1,4,3947,7438,33.1,32914005,yes
+windows-x64,text,make,7-Zip,26.06,zip,1,4,2345,2328,135.8,37907872,yes
+windows-x64,text,make,7-Zip,26.06,7z,1,4,3253,6469,11.3,33406883,yes
+windows-x64,text,make,WinRAR,730,zip,1,4,1157,1750,16.2,38160895,yes
+windows-x64,text,make,WinRAR,730,zip,3,4,2073,3656,16.2,36293521,yes
+windows-x64,text,make,WinRAR,730,zip,5,4,2334,4000,16.2,36211417,yes
+windows-x64,text,make,WinRAR,730,rar,1,4,1676,2516,289.6,35251921,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,fast,4,546,547,4.8,52706102,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,normal,4,1658,1641,4.8,36879129,yes
+windows-x64,text,make,RustyRAR,0.3.4,zip,maximum,4,3400,3391,4.8,36493434,yes
+windows-x64,text,make,Windows tar,3.8.9,zip,,4,4747,4781,2.0,36524952,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,zip,,4,192,188,10.8,35194968,yes
+windows-x64,text,unpack,7-Zip,26.06,zip,,4,539,531,2.4,35194968,yes
+windows-x64,text,unpack,WinRAR,730,zip,,4,516,500,8.4,35194968,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,zip,,4,276,281,4.4,35194968,yes
+windows-x64,text,unpack,Windows tar,3.8.9,zip,,4,368,359,1.3,35194968,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,7z,,4,1026,1016,128.2,25399294,yes
+windows-x64,text,unpack,7-Zip,26.06,7z,,4,931,922,121.5,25399294,yes
+windows-x64,text,unpack,WinRAR,730,7z,,4,1181,1016,124.8,25399294,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,7z,,4,1927,1938,33.4,25399294,yes
+windows-x64,text,unpack,Tipjai RAR,1.0.0,rar,,4,387,531,44.8,28649974,yes
+windows-x64,text,unpack,7-Zip,26.06,rar,,4,326,328,34.5,28649974,yes
+windows-x64,text,unpack,WinRAR,730,rar,,4,480,688,42.3,28649974,yes
+windows-x64,text,unpack,RustyRAR,0.3.4,rar,,4,1031,625,231.8,28649974,yes
+windows-x64,text,unpack,Windows tar,3.8.9,rar,,4,815,812,65.3,28649974,yes

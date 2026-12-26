@@ -1,0 +1,21 @@
+ZIP creation: Silesia on Windows x64
+Tipjai RAR level 5: 5 runs, 1480 ms, 67,667,537 bytes. All times in ms: [1449, 1473, 1480, 1496, 1498]
+Tipjai RAR level 1: 5 runs, 644 ms, 73,643,773 bytes. All times in ms: [641, 642, 644, 681, 732]
+7-Zip level 5: 3 runs, 12968 ms, 65,636,396 bytes. All times in ms: [12947, 12968, 13063]
+7-Zip level 1: 5 runs, 2637 ms, 70,252,453 bytes. All times in ms: [2553, 2603, 2637, 2652, 2665]
+
+Remote: first frame vs median delay, milliseconds
+TailRemote: 654 ms (619 to 984), 47.1 ms
+Tipjai Remote Sharpest: 151 ms (115 to 173), 48.4 ms
+Tipjai Remote Smoothest: 119 ms (91 to 252), 48.4 ms
+
+Task: total CPU time and median private memory
+Tipjai Task in front: 1187.147 ms, 12.54 MB
+Task Manager beside in front: 9431.918 ms, 228.36 MB
+Task Manager / Tipjai Task: 7.9x 18.2x
+Tipjai Task behind: 946.067 ms, 12.53 MB
+Task Manager beside behind: 9069.236 ms, 228.73 MB
+Task Manager / Tipjai Task: 9.6x 18.3x
+
+Voice set 2, occurrences of 555 across 60 prompts: 0 in amounts, 2 in messages.
+These are test inputs. No voice ranking is computed here.
