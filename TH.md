@@ -60,3 +60,9 @@ Smoothest เปิดทัน 4 ครั้ง ส่วน Sharpest เป�
 [ลองเลื่อนเวลาเอง](https://tipjai.github.io/soundcheck/remote-th/)
 
 [ดาวน์โหลดสมุดงาน](remote-starts.ipynb) แล้วเปิดใน Jupyter ที่มี Python 3 และ Matplotlib ข้อมูลครบทั้ง 21 รอบอยู่ในไฟล์ เปิดใช้ได้โดยไม่ต้องต่อเน็ต
+
+[เปิดดูกราฟเวลารีโมตได้โดยไม่ต้องเข้าสู่ระบบ](https://nbviewer.org/github/Tipjai/benchmarks/blob/main/remote-starts.ipynb)
+
+## บีบไฟล์เสร็จก่อน แล้วจะส่งถึงก่อนด้วยไหม?
+
+[Notebook](zip-upload.ipynb) / [Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/zip-upload.ipynb)

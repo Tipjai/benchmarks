@@ -67,3 +67,9 @@ At 150 ms, Smoothest made it four times and Sharpest three. At 200 ms, Sharpest 
 [Try the slider](https://tipjai.github.io/soundcheck/remote-en/)
 
 [Run offline](remote-starts.ipynb) with Jupyter, Python 3 and Matplotlib. The notebook contains all 21 measurements and the chart.
+
+[Read the remote desktop results without signing in](https://nbviewer.org/github/Tipjai/benchmarks/blob/main/remote-starts.ipynb)
+
+## Which ZIP reaches the other person first?
+
+[Notebook](zip-upload.ipynb) / [Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/zip-upload.ipynb)
