@@ -37,7 +37,9 @@ TailRemote took longer to show the first frame and had a slightly lower delay on
 
 ### What does a CPU monitor cost?
 
-In a single 60-second foreground run on one Windows 11 computer, Windows Task Manager used 9.432 seconds of CPU time versus 1.187 for Tipjai Task. Median private memory was 228.36 MB versus 12.54 MB. This measures the cost of the monitors themselves. [See how the numbers change behind other windows](https://research.tipjai.com/en/research/task-manager-benchmark/).
+![Estimated CPU time in each second of the foreground run](cpu.png)
+
+Both programs ran on one Windows 11 PC. Tipjai Task was in use and Windows Task Manager was minimized. The report estimates CPU time from processor cycles. In 60 seconds, Task Manager used an estimated 9.432 seconds of CPU time versus 1.187 for Tipjai Task. Median private memory was 228.36 MB versus 12.54 MB. This measures the cost of the monitors themselves. [See how the numbers change behind other windows](https://research.tipjai.com/en/research/task-manager-benchmark/).
 
 ### Why did the voice laugh at a price?
 
