@@ -55,3 +55,5 @@ Of the 60 prompts in the [Thai voice benchmark](https://research.tipjai.com/en/r
 | [voice.csv](voice.csv) | [14 Oct 2026](https://research.tipjai.com/data/thai-tip-alerts-set2.csv) | 60 |
 
 [Watch the short English explanation](https://tipjai.github.io/soundcheck/research-en/)
+
+[Count slow starts in Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/remote.ipynb) / [Notebook](remote.ipynb)

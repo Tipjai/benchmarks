@@ -48,3 +48,5 @@
 ## ลองคำนวณเอง
 
 ดาวน์โหลดทั้งโฟลเดอร์แล้วใช้ Python 3.9 ขึ้นไปรัน `python check.py` ได้เลย โปรแกรมจะอ่าน [ข้อมูลทั้งสี่ชุด](README.md#published-data) ในเครื่องแล้วแสดง [ผลคำนวณ](results.txt) ตัวอย่างเสียงในไฟล์ CSV มีเฉพาะข้อความที่ใช้ทดสอบ จึงใช้คำนวณอันดับเสียงอ่านใหม่ไม่ได้
+
+[ลองเปลี่ยนเวลาที่คุณยอมรอได้ใน Google Colab](https://colab.research.google.com/github/Tipjai/benchmarks/blob/main/remote.ipynb) / [Notebook](remote.ipynb)
